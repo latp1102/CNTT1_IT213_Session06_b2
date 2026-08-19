@@ -1,0 +1,7 @@
+D:\IT213\Session06\Ss06_b2\src\main\java\com\rikkei\pay\config\BankingToolConfiguration.java
+D:\IT213\Session06\Ss06_b2\src\main\java\com\rikkei\pay\dto\TransferRequest.java
+D:\IT213\Session06\Ss06_b2\src\main\java\com\rikkei\pay\dto\TransferResponse.java
+D:\IT213\Session06\Ss06_b2\src\main\java\com\rikkei\pay\dto\TransferStatus.java
+D:\IT213\Session06\Ss06_b2\src\main\java\com\rikkei\pay\RikkeiPayApplication.java
+D:\IT213\Session06\Ss06_b2\src\main\java\com\rikkei\pay\runner\ToolRegistrationReporter.java
+D:\IT213\Session06\Ss06_b2\src\main\java\com\rikkei\pay\tool\CoreBankingService.java

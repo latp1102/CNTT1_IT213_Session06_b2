@@ -1,0 +1,7 @@
+com\rikkei\pay\dto\TransferResponse.class
+com\rikkei\pay\dto\TransferStatus.class
+com\rikkei\pay\dto\TransferRequest.class
+com\rikkei\pay\config\BankingToolConfiguration.class
+com\rikkei\pay\tool\CoreBankingService.class
+com\rikkei\pay\runner\ToolRegistrationReporter.class
+com\rikkei\pay\RikkeiPayApplication.class
